@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Page image translator</title>
+    <meta
+      name="description"
+      content="Chrome extension that translates text inside images on webpages into English, on your computer."
+    />
+    <link rel="canonical" href="https://willchristophersander.github.io/page-image-translator/" />
+    <link rel="stylesheet" href="../assets/css/style.css?v=20260206" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container">
+        <a class="logo" href="../index.html">Will Christopher Sander</a>
+        <nav class="site-nav" aria-label="Main navigation">
+          <a href="../index.html">Home</a>
+          <a href="../projects.html">Projects</a>
+          <a href="../code-reviews.html">Code Reviews</a>
+          <a href="../coursework.html">Coursework</a>
+          <a href="../experience.html">Experience</a>
+          <a href="../contact.html">Contact</a>
+          <a href="../resume.html">Resume</a>
+        </nav>
+        <form class="header-search" role="search" aria-label="Site search" action="../search.html" method="get">
+          <input type="search" name="q" placeholder="Search…" autocomplete="off" />
+        </form>
+      </div>
+    </header>
+
+    <main>
+      <section class="page-hero">
+        <div class="container">
+          <p class="eyebrow">Chrome extension</p>
+          <h1>Page image translator</h1>
+          <p class="lede">
+            Natively translates images on webpages. Words inside a picture are
+            read on your computer and rewritten in English, right on the image.
+            Reading and translation stay on your computer.
+          </p>
+          <div class="cta-row">
+            <a class="button ghost" href="privacy.html">Privacy policy</a>
+            <a class="button ghost" href="mailto:wsander@uvm.edu">Contact</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container" style="max-width: 46rem">
+          <h2>What it does</h2>
+          <p>
+            It works as you browse. English pages are left alone. On other pages,
+            pictures near the window are translated automatically. You can pause a
+            site, turn a site on, or right-click one picture and choose
+            <strong>Translate image to English</strong>.
+          </p>
+          <p>
+            The text reader comes with the extension. Chrome's built-in translator
+            writes the English by default. The first time you need a language, the
+            popup asks you to download that language pack. A line whose pack is
+            missing is left as printed.
+          </p>
+
+          <h2>What stays on your computer</h2>
+          <p>
+            <strong>Nothing from the pages you visit leaves your computer.</strong>
+            Pictures and the words read from them are handled on your machine.
+            They are not uploaded to the developer, not sold, and not written to a
+            remote log. Optional model downloads are model weights only, not page
+            content.
+          </p>
+          <p>
+            Full details:
+            <a href="privacy.html">Privacy policy</a>.
+          </p>
+
+          <h2>Requirements</h2>
+          <p>
+            Chrome 138 or later. No account. No local server required for the
+            default setup.
+          </p>
+
+          <h2>Limits</h2>
+          <p>
+            It does not translate a picture that is only a CSS background, a WebGL
+            canvas, or a right-click on a canvas. Names, short idioms, and comic
+            dialogue are often imperfect. English is the only language it paints.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <span>© 2026 Will Christopher Sander</span>
+        <span>Page image translator</span>
+      </div>
+    </footer>
+  </body>
+</html>
