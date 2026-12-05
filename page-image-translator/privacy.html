@@ -6,7 +6,7 @@
     <title>Privacy policy | Page image translator</title>
     <meta
       name="description"
-      content="Privacy policy for the Page image translator Chrome extension."
+      content="Privacy policy for the Page image translator Chrome extension. Nothing from the pages you visit leaves your computer."
     />
     <link rel="stylesheet" href="../assets/css/style.css?v=20260206" />
   </head>
@@ -45,6 +45,14 @@
             the extension you install from the Chrome Web Store.
           </p>
 
+          <p>
+            <strong>Nothing from the pages you visit leaves your computer.</strong>
+            Pictures, words read from those pictures, page titles, visible text, and
+            site preferences stay on your machine. They are never uploaded to the
+            developer, never sold, never written to a remote log, and never sent to
+            an analytics service.
+          </p>
+
           <h2>What the extension does</h2>
           <p>
             On a page you are viewing, the extension finds pictures, reads the text
@@ -63,41 +71,51 @@
             To read a picture, the extension requests it again from the site that
             served it. That request is made with the same cookies your browser would
             send, so a picture behind a login can still be read. The picture is
-            handled in memory. It is not uploaded to the developer, not sold, and
-            not written to a log.
+            handled in memory on your computer only.
           </p>
           <p>
             The words of a line are translated on your computer by Chrome's own
             translator, unless you choose another option in the popup. Choosing
             Chrome's built-in model, or the optional local model, still keeps the
             words on your computer. Choosing the local app sends only those words to
-            a program you run yourself at <code>127.0.0.1</code>. The picture is not
-            sent.
+            a program you run yourself at <code>127.0.0.1</code> on the same
+            machine. The picture is not sent, and nothing is sent off that machine.
           </p>
           <p>
             Chrome's language detector may read the page's title and visible text,
-            inside Chrome, to tell an English page from a foreign one. That text is
-            not sent to the developer.
+            inside Chrome, to tell an English page from a foreign one. That text
+            stays on your computer.
           </p>
 
-          <h2>What leaves the computer</h2>
+          <h2>Model downloads (not page content)</h2>
           <p>
             The extension does not run an account, an analytics service, or a remote
-            log.
+            log, and it does not transmit page content anywhere.
           </p>
           <p>
-            The core text readers are included in the package and are not
-            downloaded. If a picture uses Korean, Arabic, Cyrillic, Devanagari,
-            Greek, Thai, Tamil, Telugu, or the older Chinese and Japanese reader,
-            the extension downloads that reader from Hugging Face the first time it
-            is needed and keeps it on disk in the extension's private storage. If
-            you press Download local model, the extension downloads Helsinki-NLP's
-            opus-mt mul-eng weights from Hugging Face. Those downloads are model
-            files, not page contents.
+            The only network requests that are not back to a page you already opened
+            are optional downloads of model files onto your computer:
           </p>
+          <ul>
+            <li>
+              The core text readers are included in the package and are not
+              downloaded. If a picture uses Korean, Arabic, Cyrillic, Devanagari,
+              Greek, Thai, Tamil, Telugu, or the older Chinese and Japanese reader,
+              the extension downloads that reader from Hugging Face the first time
+              it is needed and keeps it on disk in the extension's private storage.
+            </li>
+            <li>
+              If you press Download local model, the extension downloads
+              Helsinki-NLP's opus-mt mul-eng weights from Hugging Face.
+            </li>
+            <li>
+              Chrome downloads its own language packs when you press Download in the
+              popup. Those requests are Chrome's, to Google.
+            </li>
+          </ul>
           <p>
-            Chrome downloads its own language packs when you press Download in the
-            popup. Those requests are Chrome's, to Google.
+            Those downloads are model weights only. No pictures, words, or other
+            page content are included in them.
           </p>
 
           <h2>What is stored</h2>
