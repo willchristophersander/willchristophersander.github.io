@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Privacy policy | Page image translator</title>
+    <meta
+      name="description"
+      content="Privacy policy for the Page image translator Chrome extension."
+    />
+    <link rel="stylesheet" href="../assets/css/style.css?v=20260206" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container">
+        <a class="logo" href="../index.html">Will Christopher Sander</a>
+        <nav class="site-nav" aria-label="Main navigation">
+          <a href="../index.html">Home</a>
+          <a href="../projects.html">Projects</a>
+          <a href="../code-reviews.html">Code Reviews</a>
+          <a href="../coursework.html">Coursework</a>
+          <a href="../experience.html">Experience</a>
+          <a href="../contact.html">Contact</a>
+          <a href="../resume.html">Resume</a>
+        </nav>
+        <form class="header-search" role="search" aria-label="Site search" action="../search.html" method="get">
+          <input type="search" name="q" placeholder="Search…" autocomplete="off" />
+        </form>
+      </div>
+    </header>
+
+    <main>
+      <section class="page-hero">
+        <div class="container">
+          <h1>Privacy policy</h1>
+          <p class="lede">Page image translator, version 1.0.0</p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container" style="max-width: 46rem">
+          <p>
+            This policy covers the Chrome extension. It does not cover the optional
+            Python program in the project repository. That program is not part of
+            the extension you install from the Chrome Web Store.
+          </p>
+
+          <h2>What the extension does</h2>
+          <p>
+            On a page you are viewing, the extension finds pictures, reads the text
+            in them, translates that text into English, and shows the English in
+            place of the original letters. It does this on your computer.
+          </p>
+
+          <h2>What it accesses</h2>
+          <p>
+            The extension asks to read and change pages so it can see pictures and
+            replace them with the translation. That permission covers every site,
+            because the translation runs as you browse rather than after you pick a
+            single page.
+          </p>
+          <p>
+            To read a picture, the extension requests it again from the site that
+            served it. That request is made with the same cookies your browser would
+            send, so a picture behind a login can still be read. The picture is
+            handled in memory. It is not uploaded to the developer, not sold, and
+            not written to a log.
+          </p>
+          <p>
+            The words of a line are translated on your computer by Chrome's own
+            translator, unless you choose another option in the popup. Choosing
+            Chrome's built-in model, or the optional local model, still keeps the
+            words on your computer. Choosing the local app sends only those words to
+            a program you run yourself at <code>127.0.0.1</code>. The picture is not
+            sent.
+          </p>
+          <p>
+            Chrome's language detector may read the page's title and visible text,
+            inside Chrome, to tell an English page from a foreign one. That text is
+            not sent to the developer.
+          </p>
+
+          <h2>What leaves the computer</h2>
+          <p>
+            The extension does not run an account, an analytics service, or a remote
+            log.
+          </p>
+          <p>
+            The core text readers are included in the package and are not
+            downloaded. If a picture uses Korean, Arabic, Cyrillic, Devanagari,
+            Greek, Thai, Tamil, Telugu, or the older Chinese and Japanese reader,
+            the extension downloads that reader from Hugging Face the first time it
+            is needed and keeps it on disk in the extension's private storage. If
+            you press Download local model, the extension downloads Helsinki-NLP's
+            opus-mt mul-eng weights from Hugging Face. Those downloads are model
+            files, not page contents.
+          </p>
+          <p>
+            Chrome downloads its own language packs when you press Download in the
+            popup. Those requests are Chrome's, to Google.
+          </p>
+
+          <h2>What is stored</h2>
+          <p>
+            On disk: the list of sites you turned on or off, the mode you chose,
+            whether translation is paused, how long a picture is held, and any
+            extra reader or optional model you downloaded.
+          </p>
+          <p>
+            In memory, for 30 minutes, up to 40 translated pictures, so the same
+            picture is not read twice. Forget saved drops them. Closing Chrome or
+            reloading the extension drops them. They are not written to Chrome's
+            HTTP cache or to IndexedDB.
+          </p>
+
+          <h2>Children</h2>
+          <p>
+            The extension is not directed at children, and it does not ask for
+            anyone's age.
+          </p>
+
+          <h2>Changes</h2>
+          <p>
+            The version at the top of this page is the extension version this text
+            matches. A later version that handles data differently will replace this
+            page.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <span>© 2026 Will Christopher Sander</span>
+        <span>Page image translator privacy policy</span>
+      </div>
+    </footer>
+  </body>
+</html>
